@@ -1,13 +1,21 @@
 {
   "current": {
     "price": 1084.09,
-    "date": "2026-12-05",
-    "timestamp": "2026-12-05T16:58:02.868Z",
+    "date": "2026-12-06",
+    "timestamp": "2026-12-06T16:55:56.890Z",
     "source": "Yahoo Finance HO=F",
     "rawPrice": 3.46,
     "rawUnit": "USD/gallon"
   },
   "history": [
+    {
+      "price": 1084.09,
+      "date": "2026-12-06",
+      "timestamp": "2026-12-06T16:55:56.890Z",
+      "source": "Yahoo Finance HO=F",
+      "rawPrice": 3.46,
+      "rawUnit": "USD/gallon"
+    },
     {
       "price": 1084.09,
       "date": "2026-12-05",
